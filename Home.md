@@ -2,6 +2,8 @@ Font Swapping Code
 
 In case you ever need to do something like this, here's a quick way to add a method to swap fonts on a navbar, header tags, and p tags as a way to see what you want to use for a project. Just add three divs with the IDs of headerFont, titleFont and paragraphFont (and descriptive text in front of each div), and set your fonts in the font array by the names you've given in CSS and the name you'd want to see on the page.
 
+(also, have  CSS class with the font-family specified, or just tweak this code so that it updates the font-family directly - this is already using jQuery, so that's a simple fix!)
+
 `function Font(fontName, display) {`
 	`this.FontName = fontName;`
 	`this.Display = display;`
